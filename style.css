@@ -8,43 +8,49 @@
     src: url(fonts/Outfit-Medium.ttf);
 }
 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 .logofirstpart {
     background-color: white;
     justify-content: center;
     align-items: center;
     display: flex;
     font-family: sans-serif;
-    font-size: 800%;
-    width: 100vw;
-    height: 180px;
+    font-size: clamp(2.8rem, 17vw, 8rem);
+    width: 100%;
+    height: clamp(100px, 20vw, 180px);
     color: black;
 }
 
 .logosecondpart {
-    width: 100vw;
+    width: 100%;
     justify-content: center;
     align-items: center;
     display: flex;
     background-color: black;
     color: white;
-    font-size: 700%;
-    height: 180px;
+    font-size: clamp(2.4rem, 17vw, 7rem);
+    height: clamp(100px, 20vw, 180px);
     font-family: cascadiaMono-Light;
 }
 
 .logothirdpart {
-    width: 100vw; /* Recomendado en lugar de 100vw para evitar scroll horizontal */
+    width: 100%;
     justify-content: center;
     align-items: center;
     display: flex;
     background-color: black;
     color: white;
-    font-size: 180%;
-    height: 50px;
+    font-size: clamp(0.85rem, 6vw, 1.8rem);
+    min-height: 50px;
+    height: auto;
+    padding: 10px 12px;
     border: 2px solid white;
-    box-sizing: border-box; /* Evita que el borde sume ancho o alto extra */
     font-family: cascadiaMono-Light;
-    letter-spacing: 16px;
+    letter-spacing: clamp(4px, 2vw, 16px);
+    text-align: center;
 }
 
 body {
@@ -61,7 +67,6 @@ body {
     font-family: Outfit-Medium;
 }
 
-/* Patrón de círculos rotado */
 body::before {
     content: "";
     position: fixed;
@@ -72,7 +77,6 @@ body::before {
     transform: rotate(30deg);
 }
 
-/* Viñeta negra en los bordes de la pantalla */
 body::after {
     content: "";
     position: fixed;
@@ -92,89 +96,135 @@ body::after {
 }
 
 h1 {
-    font-size: 540%;
+    font-size: clamp(2.2rem, 7vw, 5.4rem);
 }
 
 h2 {
-    font-size: 200%;
+    font-size: clamp(1.3rem, 3.5vw, 2rem);
 }
 
 section h1,
 section h2 {
-    margin: 2px; /* Quita los márgenes por defecto del navegador para controlar el espacio exacto */
+    margin: 2px;
 }
 
 .info-section {
-    margin-left: 100px;
-    align-self: flex-start; /* La mueve a la izquierda en un contenedor flex en columna */
-    width: auto; /* O un ancho fijo/máximo, por ejemplo: max-width: 600px; */
-    gap: 10px; /* Espacio entre el h1 y el h2 */
+    width: 100%;
+    padding: 24px clamp(20px, 7vw, 100px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .meet-team {
-    background-color: #212121;
+    background-color: #21212199;
     border: 2px solid white;
-    width: 100vw;
+    width: 100%;
+    padding: 32px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 34px; /* Reemplaza los <br> por espaciado limpio */
+    gap: 34px;
 }
 
 .members {
     display: flex;
-    flex-wrap: wrap;        /* Permite que bajen en pantallas pequeñas */
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 70px;              /* Espacio horizontal entre cada miembro */
+    gap: clamp(24px, 5vw, 70px);
 }
 
 .member-card {
     display: flex;
-    flex-direction: column; /* Pone el texto debajo de la imagen */
-    align-items: center;    /* Centra el texto respecto a la imagen */
-    gap: 10px;              /* Espacio entre la imagen y su nombre */
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
     text-align: center;
 }
 
 .member {
     border-radius: 50%;
-    width: 180px;           /* Ajusta al tamaño que ya tengas */
-    height: 180px;
-    object-fit: cover;      /* Evita que las fotos se deformen */
+    width: clamp(130px, 28vw, 180px);
+    height: clamp(130px, 28vw, 180px);
+    object-fit: cover;
     display: block;
 }
 
- .member-card p {
-    font-size: 150%;
-    margin: 0px;
+.member-card p {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    margin: 0;
     color: white;
 }
 
 #blinded-card {
     background-image: url("assets/BLINDEDBanner.png");
-    background-size: cover;        /* Cubre toda la section sin deformarse */
-    background-position: center;   /* Centra la imagen */
-    background-repeat: no-repeat;  /* Evita que se repita en mosaico */
-    padding-left: 100px;
-    width: 100vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px clamp(20px, 7vw, 100px);
+    width: 100%;
     border: 2px solid rgb(190, 190, 190);
 }
 
 #blinded-card p {
-    font-size: 200%;
+    font-size: clamp(1.1rem, 3vw, 2rem);
 }
 
-.contact {
-    background-color: white;
-    font-size: 230%;
+#minimal-description {
+    background: linear-gradient(rgb(54, 39, 190), rgb(69, 69, 117));
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    width: 100vw;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px clamp(20px, 6vw, 80px);
+    width: 100%;
+    border: 2px solid rgb(190, 190, 190);
+    text-align: center;
+    gap: 16px;
+}
+
+#minimal-description img {
+    width: clamp(90px, 22vw, 150px);
+    height: auto;
+}
+
+#minimal-description small {
+    max-width: 720px;
+    line-height: 1.4;
+}
+
+#MinimalEngineDescription {
+    font-size: clamp(1.1rem, 2.8vw, 2rem);
+}
+
+.contact {
+    background-color: white;
+    font-size: clamp(1.2rem, 3.5vw, 2.3rem);
+    padding: 32px 20px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
     color: black;
 }
 
 a {
     color: black;
+}
+
+footer {
+    display: contents;
+}
+
+small {
+    font-size: clamp(0.85rem, 2vw, 1.15rem);
+    color: #b7b8b9;
 }
