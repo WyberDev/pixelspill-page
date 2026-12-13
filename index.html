@@ -1,105 +1,100 @@
 <!DOCTYPE html>
-<meta charset="UTF-8">
-<meta lang="en">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta property="og:title" content="Living Machine Interactive | Indie Game Studio">
-<meta property="og:description" content="Hard Sci-Fi Games.">
-<title>Living Machine Interactive</title>
-    <link rel="icon" type="image/png" href="assets/LMIcircle.png">
-
-<!-- <link rel="icon" type="image/x-icon" href="/assets/logo.png"> -->
-<!-- <meta property="og:image" content="https://imgur.com/a/ELkZBjW"> -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="Living Machine Interactive | Indie Game Studio">
+  <meta property="og:description" content="Hard Sci-Fi Games.">
+  <title>Living Machine Interactive</title>
+  <link rel="icon" type="image/png" href="assets/LMIcircle.png">
+  <link rel="stylesheet" href="style.css">
+</head>
 
 <body>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<section class="logofirstpart">LIVING</section>
-<section class="logosecondpart">MACHINE</section>
-<section class="logothirdpart">INTERACTIVE</section>
+  <select id="language-chooser">
+    <option value="en">English</option>
+    <option value="es">Español</option>
+  </select>
 
-<section class="info-section">
-<br> <br> <br>
-<h1>An Indie Game Studio</h1>
-<h2>Focused on immersive and polished experiences. <br> Creators of BLINDED</h2>
-</section>
+  <section class="logofirstpart">LIVING</section>
+  <section class="logosecondpart">MACHINE</section>
+  <section class="logothirdpart">INTERACTIVE</section>
 
-<br> <br> <br> <br>
-
-<section class="meet-team">
+  <section class="info-section">
     <br>
-    <h1>Meet the team</h1>
+    <h1 data-i18n="hero_title">An Indie Game Studio</h1>
+    <h2 data-i18n="hero_subtitle">Focused on immersive and polished experiences.<br>Creators of BLINDED</h2>
+    <br>
+  </section>
 
-  <div class="members">
-    <div class="member-card">
-      <img src="assets/wyber__.jpg" alt="WyberBurned" class="member">
-      <p>WyberBurned</p>
-      <p>CEO & Game Director</p>
+  <section class="meet-team">
+    <h1 data-i18n="meet_team">Meet the team</h1>
+
+    <div class="members">
+      <div class="member-card">
+        <img src="assets/wyber__.jpg" alt="WyberBurned" class="member">
+        <p>WyberBurned</p>
+        <p data-i18n="role_ceo">CEO & Game Director</p>
+      </div>
+
+      <div class="member-card">
+        <img src="assets/davzk__.png" alt="DizzyDavzk" class="member">
+        <p>@DizzyDavzk</p>
+        <p data-i18n="role_composer">Music Composer</p>
+      </div>
+
+      <div class="member-card">
+        <img src="assets/rn__.jpg" alt="rn!" class="member">
+        <p>rn!</p>
+        <p data-i18n="role_qa_lead">QA Lead</p>
+      </div>
+
+      <div class="member-card">
+        <img src="assets/grone011__.jpeg" alt="grone011" class="member">
+        <p>grone011</p>
+        <p data-i18n="role_dir_assistant">Director Assistant</p>
+      </div>
+
+      <div class="member-card">
+        <img src="assets/thiago__.jpeg" alt="Thiago Clericetti" class="member">
+        <p>Thiago Clericetti</p>
+        <p data-i18n="role_qa">QA</p>
+      </div>
     </div>
+  </section>
 
-    <div class="member-card">
-      <img src="assets/davzk__.png" alt="DizzyDavzk" class="member">
-      <p>@DizzyDavzk</p>
-      <p>Music Composer</p>
-    </div>
+  <h1 data-i18n="our_games">Our Games</h1>
 
-    <div class="member-card">
-      <img src="assets/rn__.jpg" alt="rn!" class="member">
-      <p>rn!</p>
-      <p>QA Lead</p>
-    </div>
+  <section id="blinded-card">
+    <br>
+    <h1>BLINDED</h1>
+    <p data-i18n="blinded_desc">BLINDED is a psychological horror game based on stealth,<br>but blindfolded.</p>
+    <br>
+  </section>
 
-    <div class="member-card">
-      <img src="assets/grone011__.jpeg" alt="grone011" class="member">
-      <p>grone011</p>
-      <p>Director Assistant</p>
-    </div>
+  <section id="minimal-description">
+    <h1 data-i18n="under_the_hood">Under The Hood</h1>
+    <h2 data-i18n="minimal_subtitle">Our graphics engine, MinimalEngine</h2>
+    <p id="MinimalEngineDescription" data-i18n="minimal_desc">
+      Minimal Engine is our 2D game engine, written in C# on top of the MonoGame framework, with cross-platform support
+    </p>
 
-    <div class="member-card">
-      <img src="assets/thiago__.jpeg" alt="Thiago Clericetti" class="member">
-      <p>Thiago Clericetti</p>
-      <p>QA</p>
-    </div>
-  </div>
-  <br>
-</section>
+    <img src="assets/MLLogo.png" alt="Minimal Engine Logo" width="150">
 
-<h1>Our Games</h1>
+    <p id="warning" data-i18n="minimal_warning">
+      <small>MinimalEngine is a private, closed-source tool belonging to Living Machine Interactive. It is not distributed or sold to the public; any copy offered externally is illegitimate.</small>
+    </p>
+  </section>
 
-<section id="blinded-card">
-<br>
-<br>
-<br>
-<h1>BLINDED</h1>
-<p>BLINDED is a psychological horror game based on stealth,<br> but blindfolded.</p>
-<br>
-<br>
-</section>
+  <section class="contact">
+    <footer>
+      <p data-i18n="contact_prompt">Have any questions? Contact us!</p>
+      <a href="mailto:lmicontact@protonmail.com" data-i18n="send_email">Send an email</a>
+      <a id="eula-link" href="EULA-en.html" data-i18n="terms">Terms & Conditions</a>
+      <p data-i18n="copyright">© 2026 Living Machine Interactive. All rights reserved.</p>
+    </footer>
+  </section>
 
-<section id="minimal-description">
-<br>
-<h1>Under The Hood</h1>
-<br>
-<h2>Our graphics engine, MinimalEngine</h2>
-<p id="MinimalEngineDescription">Minimal Engine is our 2D game engine, written in C# on top of the MonoGame framework,
-  with cross-platform support</p>
-
-<img src="assets/MLLogo.png" alt="Minimal Engine Logo" width="150">
-<br>
-<p id="warning"><small>MinimalEngine is a private, closed-source tool belonging to
-  Living Machine Interactive. It is not distributed or sold to the public; any copy offered externally is illegitimate.</small></p>
-
-</section>
-
-<section class="contact">
-<footer>
-<p>Have any questions? Contact us!</p>
-<a href="mailto:lmicontact@protonmail.com">Send an email</a>
-<a href="EULA-en.html">Terms & Conditions</a>
-<p>© 2026 Living Machine Interactive. All rights reserved.</p>
-</footer>
-</section>
-
-</head>
-<link rel="stylesheet" href="style.css">
+  <script src="main.js"></script>
 </body>
+</html>
